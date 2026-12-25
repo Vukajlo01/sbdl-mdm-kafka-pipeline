@@ -1,0 +1,25 @@
+# IDE
+/shelf/
+/workspace.xml
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+Pipfile.lock
+.pytest_cache/
+
+# Spark / Hive local artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Build output
+sbdl.zip
+
+# Secrets - never commit
+conf/secrets.conf
+.env
